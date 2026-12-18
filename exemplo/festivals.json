@@ -1,0 +1,43 @@
+{
+  "travelers": 2,
+  "budget": 1600,
+  "reference_date": "2026-12-18",
+  "festivals": [
+    {
+      "name": "Solstice Lights Festival",
+      "city": "Porto Azul",
+      "start": "2027-07-10",
+      "end": "2027-07-12",
+      "ticket": 180,
+      "lodging_night": 90,
+      "travel": 140
+    },
+    {
+      "name": "Riverbend Folk Weekend",
+      "city": "Vila Serena",
+      "start": "2027-07-11",
+      "end": "2027-07-13",
+      "ticket": 120,
+      "lodging_night": 70,
+      "travel": 95
+    },
+    {
+      "name": "Highland Jazz Days",
+      "city": "Serra Alta",
+      "start": "2027-08-21",
+      "end": "2027-08-24",
+      "ticket": 240,
+      "lodging_night": 110,
+      "travel": 210
+    },
+    {
+      "name": "Coastal Cinema Nights",
+      "city": "Baia Clara",
+      "start": "2027-09-04",
+      "end": "2027-09-06",
+      "ticket": 90,
+      "lodging_night": 85,
+      "travel": 60
+    }
+  ]
+}
